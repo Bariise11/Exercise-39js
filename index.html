@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+
+<div class="container">
+    <h2>Language Translator</h2>
+
+    <label>From:</label>
+    <select id="fromLang">
+        <option value="en">English</option>
+        <option value="so">Somali</option>
+        <option value="ar">Arabic</option>
+    </select>
+
+    <label>To:</label>
+    <select id="toLang">
+        <option value="so">Somali</option>
+        <option value="en">English</option>
+        <option value="ar">Arabic</option>
+    </select>
+
+    <label>Text to Translate:</label>
+    <textarea id="inputText" placeholder="Type here..."></textarea>
+
+    <button id="translateBtn">Translate</button>
+
+    <h3>Translated Text:</h3>
+    <p id="outputText"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html> 
